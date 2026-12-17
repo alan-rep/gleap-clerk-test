@@ -1,0 +1,11 @@
+{
+    "name": "gleap-clerk-test",
+    "main": "src/index.js",
+    "compatibility_date": "2024-12-01",
+    "vars": {
+        // Your Clerk Publishable Key (pk_live_... or pk_test_...)
+        "CLERK_PUBLISHABLE_KEY": "pk_test_ZmluZXItc2VhbC03My5jbGVyay5hY2NvdW50cy5kZXYk",
+        // Comma-separated allowed origins (e.g. https://yourdomain.com,https://app.yourdomain.com), or * to allow any origin
+        "ALLOWED_ORIGINS": "*",
+    },
+}
